@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What to Bring · Daydream Adelaide Parent Guide</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    ul.checklist {
+      list-style: none;
+      padding: 0;
+    }
+    ul.checklist li {
+      cursor: pointer;
+      padding: 0.5rem;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+      background: #fff;
+      transition: background 0.2s;
+    }
+    ul.checklist li:hover {
+      background: #f0f8ff;
+    }
+    ul.checklist li.checked {
+      text-decoration: line-through;
+      color: gray;
+      background: #e0ffe0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>What to Bring</h1>
+    <h3>Please note that YOU ARE RESPONSIBLE FOR YOUR OWN MONEY AND PERSONAL DEVICES!</h3>
+  </header>
+
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="details.html">Event Details</a>
+    <a href="packing.html">What to Bring</a>
+    <a href="safety.html">Safety</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <h2>Packing List</h2>
+    <ul class="checklist" id="packing-list">
+      <li>Laptop*</li>
+      <li>Laptop Charger*</li>
+      <li>Sleeping Bag*</li>
+      <li>Pillow</li>
+      <li>Water bottle*</li>
+      <li>Snacks (or money for food)</li>
+      <li>Toiletries* (Deodorant, toothbrush, etc.)</li>
+      <li>Comfortable Clothing* (2 days)</li>
+      <li>Medication if needed</li>
+      <li>Eye Mask</li>
+      <li>Ear Plugs</li>
+      <li>Ethernet cable (If you don't have WiFi)</li>
+      <li>Extra accessories (Headphones, mouse, keyboard etc.)</li>
+      <li>A bag/suitcase</li>
+      <li>Optional: Money/ID/metroCard</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Daydream Adelaide</p>
+  </footer>
+
+  <script>
+    // Get all list items
+    const items = document.querySelectorAll("#packing-list li");
+
+    items.forEach(item => {
+      item.addEventListener("click", () => {
+        item.classList.toggle("checked");
+      });
+    });
+  </script>
+</body>
+</html>
